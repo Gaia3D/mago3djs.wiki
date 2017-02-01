@@ -21,8 +21,8 @@ var Person = function() {
 ### 1. Variable Names
 ##### <i> 카멜 표기법(Camel Notation)
 - <b>함수 이름</b> : 맨 앞글자를 대문자로 합니다. 두번째로 오는 의미있는 단어의 앞글자도 대문자로 합니다<br>
-    - <code>function MyClass{} // O
-    - <code>function Myclass{} // X
+    - <code>var Person = function{} // O
+    - <code>var Persom(){} // X
 - <b>변수 이름</b> : 맨 앞글자를 소문자로 합니다. 두번째로 오는 의미있는 단어의 앞글자는 대문자입니다.<br>
  - <code> var myName // O
  - <code> var MyName // X
