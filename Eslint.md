@@ -1,6 +1,6 @@
 *미완성*
 ESLint - pluggable linting rules 의 필요에 의해 등장했고, JSHint가 제공하는 문제가 생길만한 패턴을 찾는 기능과 JSCS가 제공하는 코드 스타일 체크 기능을 모두 제공하고 있습니다.
-<code>
+<pre><code>
 {
     "env": {			//기본적인 환경설정
         "browser": true,
@@ -29,4 +29,4 @@ ESLint - pluggable linting rules 의 필요에 의해 등장했고, JSHint가 �
         ]
     }
 }
-</code>
+</code></pre>
