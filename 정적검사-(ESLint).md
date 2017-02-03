@@ -1,6 +1,16 @@
-<b>ESLint</b> - 사용자가 직접 정의한대로 코드를 점검하고, 에러가 있으면 표시해줍니다. 또 문법 에러뿐만 아니라 코딩 스타일도 정할 수 있습니다.<br>
+### Linter<br>
+linter란 정적 타입 분석 도구를 말합니다. 많은 분석 도구(JSLint, JSHint, JCS.. )가 있지만 그 중에 mago3djs는 ESLint를 사용하고있습니다. <br>
+
+<b>ESLint를 사용하는 이유</b>
+1. JSJint가 제공하는 기능과 JSCS가 제공하는 코드 스타일 체크 기능 모두 제공하고있습니다.
+2. 사용자가 원하는 지원환경을 선택할 수 있습니다.
+
+
+
 <code>npm install --save-dev eslint gulp-eslint</code><br>
-<b>.eslintrc</b><br>
+
+원래는 .eslintrc로 사용하지만 mago3djs는 보기 편하게 eslintrc.json으로 변경했습니다.
+<b>eslintrc.json</b><br>
 <img src = "http://i.imgur.com/9PBvzz3.png">
 - <b>env</b> - 프로젝트의 사용 환경 (ex browser, node, mocha..)
  - browser : 에서 실행가능
