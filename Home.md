@@ -1,5 +1,3 @@
-### mago3djs Wiki
-
 안녕하세요 mago3djs Wiki 입니다!
 
 - [정적검사(ESLint)](https://github.com/Gaia3D/mago3djs/wiki/Eslint)
