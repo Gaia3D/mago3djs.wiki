@@ -1,5 +1,3 @@
-# Jasmine
-
 - <a name = "jasmine">Jasmine 이란??</a>
 - Spec 이나 Suite 수행을 건너뛰기
 - <a name = "spy">스파이(Spy)</a>
