@@ -1,5 +1,5 @@
 ### Linter<br>
-linter란 정적 타입 분석 도구를 말합니다. 많은 분석 도구(JSLint, JSHint, JCS.. )가 있지만 그 중에 mago3djs는 ESLint를 사용하고있습니다. <br>
+linter란 정적 타입 분석 도구를 말합니다. 많은 분석 도구(JSLint, JSHint, JCS.. )가 있지만 그중에 mago3djs는 ESLint를 사용하고있습니다. <br>
 
 <b>ESLint를 사용하는 이유</b><br>
 
