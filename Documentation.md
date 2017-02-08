@@ -4,5 +4,5 @@
 
 |   JSDoc 태그   |  구문    | 설명 | 
 | ---------------| ------------- | ------------- |
-| @param | @param {type} parameterNamedescription| 함수 또는 메서드의 매개 변수에 대한 정보를 지정합니다. |
+| @param | @param {type} parameterNamedescription | 함수 또는 메서드의 매개 변수에 대한 정보를 지정합니다. |
 | @returns | @returns @returns {type} | 반환 값을 지정합니다.|
