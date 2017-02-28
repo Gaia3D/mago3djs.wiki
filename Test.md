@@ -2,9 +2,9 @@ mago3djs는 <b>Jasmine (mocha + chai)</b>을 사용하고 있습니다. <b>Jasmi
 Test Runner Karma을 사용하고 있습니다.
 
 ### 설정 
-npm install mocha chai –g
+<code>npm install mocha chai –g</code><br>
 Node_modules 설치
-npm install --save-dev mocha chai
+<code> npm install --save-dev mocha chai</code>
 
 #### Spec 이나 Suite 수행을 건너뛰기
 삭제는 매우 비효율적이고 주석은 귀찮은 작업입니다.
