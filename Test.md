@@ -3,7 +3,6 @@ Test Runner Karma을 사용하고 있습니다.
 
 ### 설정 
 <code>npm install mocha chai –g</code><br>
-Node_modules 설치
 <code>npm install --save-dev mocha chai</code>
 
 #### Spec 이나 Suite 수행을 건너뛰기
