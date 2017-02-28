@@ -1,5 +1,10 @@
-mago3djs는 <b>Jasmine</b>을 사용하고 있습니다. <b>Jasmine</b> 자바스크립트을 테스트하기 위한 테스트 프레임워크입니다. Behavior-Driven Javascript 으로, 테스트 케이스를 쉽게 작성할 수 있게 api 가 구성되어 있습니다.
+mago3djs는 <b>Jasmine (mocha + chai)</b>을 사용하고 있습니다. <b>Jasmine</b> 자바스크립트을 테스트하기 위한 테스트 프레임워크입니다. Behavior-Driven Javascript 으로, 테스트 케이스를 쉽게 작성할 수 있게 api 가 구성되어 있습니다.
 Test Runner Karma을 사용하고 있습니다.
+
+### 설정 
+npm install mocha chai –g
+Node_modules 설치
+npm install --save-dev mocha chai
 
 #### Spec 이나 Suite 수행을 건너뛰기
 삭제는 매우 비효율적이고 주석은 귀찮은 작업입니다.
