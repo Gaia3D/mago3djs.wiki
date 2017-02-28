@@ -3,7 +3,7 @@ Test Runner Karma을 사용하고 있습니다.
 
 ### 설정 
 <code>npm install mocha chai –g</code><br>
-<code>npm install --save-dev mocha chai</code>
+<code>npm install --save-dev  mocha chai karma karma-browserify karma-chai karma-chrome-launcher karma-firefox-launcher karma-html-reporter karma-ie-launcher karma-mocha karma-mocha-reporter karma-phantomjs-launcher karma-spec-reporter</code>
 
 #### Spec 이나 Suite 수행을 건너뛰기
 삭제는 매우 비효율적이고 주석은 귀찮은 작업입니다.
