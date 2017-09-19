@@ -8,7 +8,7 @@
 ```javascript
 if(scene.magoManager != undefined) {
 			  scene.magoManager.start(scene, pass, i, numFrustums);
-			} 
+} 
 ```
 <img src="https://github.com/Gaia3D/mago3djs/blob/feature/readme/images/ko/homepage/readme.png" style="width:800px;">
 <br><br>
@@ -23,7 +23,7 @@ Modify the Scene.js file in Cesium. Add the source that executes mago3D to the f
 ```javascript
 if(scene.magoManager != undefined) {
 			  scene.magoManager.start(scene, pass, i, numFrustums);
-			} 
+} 
 ```
 <img src="https://github.com/Gaia3D/mago3djs/blob/feature/readme/images/ko/homepage/readme.png" style="width:800px;">
 <br><br>
@@ -39,7 +39,7 @@ Run gulp.task (minifyRelease) after adding the mago3D executable source to the S
 ```javascript
 if(scene.magoManager != undefined) {
 			  scene.magoManager.start(scene, pass, i, numFrustums);
-			} 
+} 
 ```
 <img src="https://github.com/Gaia3D/mago3djs/blob/feature/readme/images/ko/homepage/readme.png" style="width:800px;">
 <br><br>
