@@ -7,7 +7,7 @@
  mago3D 실행 소스: 
 ```javascript
 if(scene.magoManager != undefined) {
-			  scene.magoManager.start(scene, pass, i, numFrustums);
+   scene.magoManager.start(scene, pass, i, numFrustums);
 } 
 ```
 <img src="https://github.com/Gaia3D/mago3djs/blob/feature/readme/images/ko/homepage/readme.png" style="width:800px;">
@@ -22,7 +22,7 @@ Modify the Scene.js file in Cesium. Add the source that executes mago3D to the f
  mago3D Run Source:
 ```javascript
 if(scene.magoManager != undefined) {
-			  scene.magoManager.start(scene, pass, i, numFrustums);
+   scene.magoManager.start(scene, pass, i, numFrustums);
 } 
 ```
 <img src="https://github.com/Gaia3D/mago3djs/blob/feature/readme/images/ko/homepage/readme.png" style="width:800px;">
@@ -38,7 +38,7 @@ Run gulp.task (minifyRelease) after adding the mago3D executable source to the S
  mago3D実行ソース：
 ```javascript
 if(scene.magoManager != undefined) {
-			  scene.magoManager.start(scene, pass, i, numFrustums);
+   scene.magoManager.start(scene, pass, i, numFrustums);
 } 
 ```
 <img src="https://github.com/Gaia3D/mago3djs/blob/feature/readme/images/ko/homepage/readme.png" style="width:800px;">
