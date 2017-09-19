@@ -1,5 +1,3 @@
-## Cesium Update
-
 <b>1. mago3D 소스 추가</b> <br> <br>
  Cesium에서 Scene.js파일을 수정합니다. function executeCommands 부분에 mago3D 실행하는 소스를 추가해줍니다. <br>
  mago3D 실행 소스: 
